@@ -20,6 +20,7 @@ A hand-picked list of essential resources, tools, and libraries for web develope
 ---
 
 ## ⚡ Useful Developer Tools
+* [BestJSON](https://bestjson.com/) — Format, validate, compare, and convert JSON locally in the browser.
 * [JSON Placeholder](https://jsonplaceholder.typicode.com) — Free fake REST API for testing and prototyping.
 * [Can I Use](https://caniuse.com) — Browser support tables for modern web technologies.
 * [Carbon](https://carbon.now.sh) — Create and share beautiful images of your source code.
